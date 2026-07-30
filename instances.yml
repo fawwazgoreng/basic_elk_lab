@@ -1,0 +1,9 @@
+instances:
+  - name: "es01"
+    dns: ["localhost", "es01"]
+    ip: ["127.0.0.1"]
+  - name: "logstash"
+    dns: ["localhost", "logstash"]
+    ip: ["127.0.0.1"]
+  - name: "kibana"
+    dns: ["localhost", "kibana"]
